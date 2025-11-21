@@ -1,0 +1,20 @@
+meta {
+  name: Get Product Details
+  type: http
+  seq: 3
+}
+
+get {
+  url: https://api.ah.nl/mobile-services/product/detail/v4/fir/580559
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer 364153882_05b-4217-b40c-b158fd20b03b
+  X-Application: AHWEBSHOP
+}
+
+settings {
+  encodeUrl: true
+}

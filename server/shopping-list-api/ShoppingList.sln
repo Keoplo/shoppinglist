@@ -1,0 +1,58 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShoppingList.Api", "ShoppingList.Api.csproj", "{BD087F6F-7AD3-4B33-9FEE-72A3879FED18}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShoppingList.Managers", "..\Shopping.List.Managers\ShoppingList.Managers.csproj", "{BB4189CC-F249-4D4D-BC49-80483193BA81}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShoppingList.Models", "..\ShoppingList.Models\ShoppingList.Models.csproj", "{D09BAC35-B912-4478-A0E1-4E5EF156A6B6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShoppingList.ResourceAccess", "..\ShoppingList.ResourceAccess.cs\ShoppingList.ResourceAccess.csproj", "{4905F4C1-84A3-43C5-A2E0-81D36BF10A37}"
+	ProjectSection(ProjectDependencies) = postProject
+		{D09BAC35-B912-4478-A0E1-4E5EF156A6B6} = {D09BAC35-B912-4478-A0E1-4E5EF156A6B6}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShoppingList.Resources", "..\ShoppingList.Resources\ShoppingList.Resources.csproj", "{E47B97B7-F37C-4531-83C9-1EF38E6A6FB3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShoppingList.Resources.AlbertHeijnApi", "..\ShoppingList.Resources.AlbertHeijnApi\ShoppingList.Resources.AlbertHeijnApi.csproj", "{355B9D6A-F556-434D-BF5C-C5D67DEE5338}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BD087F6F-7AD3-4B33-9FEE-72A3879FED18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD087F6F-7AD3-4B33-9FEE-72A3879FED18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD087F6F-7AD3-4B33-9FEE-72A3879FED18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD087F6F-7AD3-4B33-9FEE-72A3879FED18}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BB4189CC-F249-4D4D-BC49-80483193BA81}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB4189CC-F249-4D4D-BC49-80483193BA81}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB4189CC-F249-4D4D-BC49-80483193BA81}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB4189CC-F249-4D4D-BC49-80483193BA81}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D09BAC35-B912-4478-A0E1-4E5EF156A6B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D09BAC35-B912-4478-A0E1-4E5EF156A6B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D09BAC35-B912-4478-A0E1-4E5EF156A6B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D09BAC35-B912-4478-A0E1-4E5EF156A6B6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4905F4C1-84A3-43C5-A2E0-81D36BF10A37}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4905F4C1-84A3-43C5-A2E0-81D36BF10A37}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4905F4C1-84A3-43C5-A2E0-81D36BF10A37}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4905F4C1-84A3-43C5-A2E0-81D36BF10A37}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E47B97B7-F37C-4531-83C9-1EF38E6A6FB3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E47B97B7-F37C-4531-83C9-1EF38E6A6FB3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E47B97B7-F37C-4531-83C9-1EF38E6A6FB3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E47B97B7-F37C-4531-83C9-1EF38E6A6FB3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{355B9D6A-F556-434D-BF5C-C5D67DEE5338}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{355B9D6A-F556-434D-BF5C-C5D67DEE5338}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{355B9D6A-F556-434D-BF5C-C5D67DEE5338}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{355B9D6A-F556-434D-BF5C-C5D67DEE5338}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {019EC299-1304-4820-B282-BB8D64F29CC1}
+	EndGlobalSection
+EndGlobal

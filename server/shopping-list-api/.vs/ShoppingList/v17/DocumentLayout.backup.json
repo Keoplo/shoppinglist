@@ -1,0 +1,247 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Personal Projects\\shopping-list\\shopping-list-api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{355B9D6A-F556-434D-BF5C-C5D67DEE5338}|..\\ShoppingList.Resources.AlbertHeijnApi\\ShoppingList.Resources.AlbertHeijnApi.csproj|c:\\personal projects\\shopping-list\\shoppinglist.resources.albertheijnapi\\implementations\\getproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E47B97B7-F37C-4531-83C9-1EF38E6A6FB3}|..\\ShoppingList.Resources\\ShoppingList.Resources.csproj|c:\\personal projects\\shopping-list\\shoppinglist.resources\\actions\\iresourceaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E47B97B7-F37C-4531-83C9-1EF38E6A6FB3}|..\\ShoppingList.Resources\\ShoppingList.Resources.csproj|c:\\personal projects\\shopping-list\\shoppinglist.resources\\actions\\products\\igetproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4905F4C1-84A3-43C5-A2E0-81D36BF10A37}|..\\ShoppingList.ResourceAccess.cs\\ShoppingList.ResourceAccess.cs.csproj|c:\\personal projects\\shopping-list\\shoppinglist.resourceaccess.cs\\implementations\\productaccess..cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4905F4C1-84A3-43C5-A2E0-81D36BF10A37}|..\\ShoppingList.ResourceAccess.cs\\ShoppingList.ResourceAccess.cs.csproj|c:\\personal projects\\shopping-list\\shoppinglist.resourceaccess.cs\\iproductaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4905F4C1-84A3-43C5-A2E0-81D36BF10A37}|..\\ShoppingList.ResourceAccess.cs\\ShoppingList.ResourceAccess.csproj|c:\\personal projects\\shopping-list\\shoppinglist.resourceaccess.cs\\shoppinglist.resourceaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D09BAC35-B912-4478-A0E1-4E5EF156A6B6}|..\\ShoppingList.Models\\ShoppingList.Models.csproj|c:\\personal projects\\shopping-list\\shoppinglist.models\\products\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB4189CC-F249-4D4D-BC49-80483193BA81}|..\\Shopping.List.Managers\\ShoppingList.Managers.csproj|c:\\personal projects\\shopping-list\\shopping.list.managers\\models\\products\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB4189CC-F249-4D4D-BC49-80483193BA81}|..\\Shopping.List.Managers\\ShoppingList.Managers.csproj|c:\\personal projects\\shopping-list\\shopping.list.managers\\shoppinglist.managers.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB4189CC-F249-4D4D-BC49-80483193BA81}|..\\Shopping.List.Managers\\Shopping.List.Managers.csproj|c:\\personal projects\\shopping-list\\shopping.list.managers\\implementations\\productmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB4189CC-F249-4D4D-BC49-80483193BA81}|..\\Shopping.List.Managers\\ShoppingList.Managers.csproj|c:\\personal projects\\shopping-list\\shopping.list.managers\\iproductmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD087F6F-7AD3-4B33-9FEE-72A3879FED18}|Shopping.List.Api.csproj|c:\\personal projects\\shopping-list\\shopping-list-api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD087F6F-7AD3-4B33-9FEE-72A3879FED18}|Shopping.List.Api.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD087F6F-7AD3-4B33-9FEE-72A3879FED18}|ShoppingList.Api.csproj|c:\\personal projects\\shopping-list\\shopping-list-api\\shoppinglist.resources.albertheijnapi\\models\\getproductsparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD087F6F-7AD3-4B33-9FEE-72A3879FED18}|ShoppingList.Api.csproj|solutionrelative:shoppinglist.resources.albertheijnapi\\models\\getproductsparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD087F6F-7AD3-4B33-9FEE-72A3879FED18}|ShoppingList.Api.csproj|c:\\personal projects\\shopping-list\\shopping-list-api\\shoppinglist.resources.albertheijnapi\\implementations\\getproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD087F6F-7AD3-4B33-9FEE-72A3879FED18}|ShoppingList.Api.csproj|solutionrelative:shoppinglist.resources.albertheijnapi\\implementations\\getproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 251,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GetProducts.cs",
+              "DocumentMoniker": "C:\\Personal Projects\\shopping-list\\shopping-list-api\\ShoppingList.Resources.AlbertHeijnApi\\Implementations\\GetProducts.cs",
+              "RelativeDocumentMoniker": "ShoppingList.Resources.AlbertHeijnApi\\Implementations\\GetProducts.cs",
+              "ToolTip": "C:\\Personal Projects\\shopping-list\\shopping-list-api\\ShoppingList.Resources.AlbertHeijnApi\\Implementations\\GetProducts.cs",
+              "RelativeToolTip": "ShoppingList.Resources.AlbertHeijnApi\\Implementations\\GetProducts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T20:53:34.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetProductsParameters.cs",
+              "DocumentMoniker": "C:\\Personal Projects\\shopping-list\\shopping-list-api\\ShoppingList.Resources.AlbertHeijnApi\\Models\\GetProductsParameters.cs",
+              "RelativeDocumentMoniker": "ShoppingList.Resources.AlbertHeijnApi\\Models\\GetProductsParameters.cs",
+              "ToolTip": "C:\\Personal Projects\\shopping-list\\shopping-list-api\\ShoppingList.Resources.AlbertHeijnApi\\Models\\GetProductsParameters.cs",
+              "RelativeToolTip": "ShoppingList.Resources.AlbertHeijnApi\\Models\\GetProductsParameters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T20:53:30.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IResourceAction.cs",
+              "DocumentMoniker": "C:\\Personal Projects\\shopping-list\\ShoppingList.Resources\\Actions\\IResourceAction.cs",
+              "RelativeDocumentMoniker": "..\\ShoppingList.Resources\\Actions\\IResourceAction.cs",
+              "ToolTip": "C:\\Personal Projects\\shopping-list\\ShoppingList.Resources\\Actions\\IResourceAction.cs",
+              "RelativeToolTip": "..\\ShoppingList.Resources\\Actions\\IResourceAction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T20:34:01.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GetProducts.cs",
+              "DocumentMoniker": "C:\\Personal Projects\\shopping-list\\ShoppingList.Resources.AlbertHeijnApi\\Implementations\\GetProducts.cs",
+              "RelativeDocumentMoniker": "..\\ShoppingList.Resources.AlbertHeijnApi\\Implementations\\GetProducts.cs",
+              "ToolTip": "C:\\Personal Projects\\shopping-list\\ShoppingList.Resources.AlbertHeijnApi\\Implementations\\GetProducts.cs",
+              "RelativeToolTip": "..\\ShoppingList.Resources.AlbertHeijnApi\\Implementations\\GetProducts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T20:31:30.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IGetProducts.cs",
+              "DocumentMoniker": "C:\\Personal Projects\\shopping-list\\ShoppingList.Resources\\Actions\\Products\\IGetProducts.cs",
+              "RelativeDocumentMoniker": "..\\ShoppingList.Resources\\Actions\\Products\\IGetProducts.cs",
+              "ToolTip": "C:\\Personal Projects\\shopping-list\\ShoppingList.Resources\\Actions\\Products\\IGetProducts.cs",
+              "RelativeToolTip": "..\\ShoppingList.Resources\\Actions\\Products\\IGetProducts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T20:30:56.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductAccess..cs",
+              "DocumentMoniker": "C:\\Personal Projects\\shopping-list\\ShoppingList.ResourceAccess.cs\\Implementations\\ProductAccess..cs",
+              "RelativeDocumentMoniker": "..\\ShoppingList.ResourceAccess.cs\\Implementations\\ProductAccess..cs",
+              "ToolTip": "C:\\Personal Projects\\shopping-list\\ShoppingList.ResourceAccess.cs\\Implementations\\ProductAccess..cs",
+              "RelativeToolTip": "..\\ShoppingList.ResourceAccess.cs\\Implementations\\ProductAccess..cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T20:26:41.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ShoppingList.ResourceAccess.csproj",
+              "DocumentMoniker": "C:\\Personal Projects\\shopping-list\\ShoppingList.ResourceAccess.cs\\ShoppingList.ResourceAccess.csproj",
+              "RelativeDocumentMoniker": "..\\ShoppingList.ResourceAccess.cs\\ShoppingList.ResourceAccess.csproj",
+              "ToolTip": "C:\\Personal Projects\\shopping-list\\ShoppingList.ResourceAccess.cs\\ShoppingList.ResourceAccess.csproj",
+              "RelativeToolTip": "..\\ShoppingList.ResourceAccess.cs\\ShoppingList.ResourceAccess.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-04T20:24:44.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IProductAccess.cs",
+              "DocumentMoniker": "C:\\Personal Projects\\shopping-list\\ShoppingList.ResourceAccess.cs\\IProductAccess.cs",
+              "RelativeDocumentMoniker": "..\\ShoppingList.ResourceAccess.cs\\IProductAccess.cs",
+              "ToolTip": "C:\\Personal Projects\\shopping-list\\ShoppingList.ResourceAccess.cs\\IProductAccess.cs",
+              "RelativeToolTip": "..\\ShoppingList.ResourceAccess.cs\\IProductAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T20:21:03.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Personal Projects\\shopping-list\\Shopping.List.Managers\\Models\\Products\\ProductDto.cs",
+              "RelativeDocumentMoniker": "..\\Shopping.List.Managers\\Models\\Products\\ProductDto.cs",
+              "ToolTip": "C:\\Personal Projects\\shopping-list\\Shopping.List.Managers\\Models\\Products\\ProductDto.cs",
+              "RelativeToolTip": "..\\Shopping.List.Managers\\Models\\Products\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T20:15:59.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ShoppingList.Managers",
+              "DocumentMoniker": "C:\\Personal Projects\\shopping-list\\Shopping.List.Managers\\ShoppingList.Managers.csproj",
+              "RelativeDocumentMoniker": "..\\Shopping.List.Managers\\ShoppingList.Managers.csproj",
+              "ToolTip": "C:\\Personal Projects\\shopping-list\\Shopping.List.Managers\\ShoppingList.Managers.csproj",
+              "RelativeToolTip": "..\\Shopping.List.Managers\\ShoppingList.Managers.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-04T20:11:22.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductModel.cs",
+              "DocumentMoniker": "C:\\Personal Projects\\shopping-list\\ShoppingList.Models\\Products\\ProductModel.cs",
+              "RelativeDocumentMoniker": "..\\ShoppingList.Models\\Products\\ProductModel.cs",
+              "ToolTip": "C:\\Personal Projects\\shopping-list\\ShoppingList.Models\\Products\\ProductModel.cs",
+              "RelativeToolTip": "..\\ShoppingList.Models\\Products\\ProductModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T20:10:43.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IProductManager.cs",
+              "DocumentMoniker": "C:\\Personal Projects\\shopping-list\\Shopping.List.Managers\\IProductManager.cs",
+              "RelativeDocumentMoniker": "..\\Shopping.List.Managers\\IProductManager.cs",
+              "ToolTip": "C:\\Personal Projects\\shopping-list\\Shopping.List.Managers\\IProductManager.cs",
+              "RelativeToolTip": "..\\Shopping.List.Managers\\IProductManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T20:07:13.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductManager.cs",
+              "DocumentMoniker": "C:\\Personal Projects\\shopping-list\\Shopping.List.Managers\\Implementations\\ProductManager.cs",
+              "RelativeDocumentMoniker": "..\\Shopping.List.Managers\\Implementations\\ProductManager.cs",
+              "ToolTip": "C:\\Personal Projects\\shopping-list\\Shopping.List.Managers\\Implementations\\ProductManager.cs",
+              "RelativeToolTip": "..\\Shopping.List.Managers\\Implementations\\ProductManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T20:05:10.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Personal Projects\\shopping-list\\shopping-list-api\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Personal Projects\\shopping-list\\shopping-list-api\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T19:59:35.669Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

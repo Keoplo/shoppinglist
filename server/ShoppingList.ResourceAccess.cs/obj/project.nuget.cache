@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "UdvD4p4S/IM=",
+  "success": true,
+  "projectFilePath": "C:\\Personal Projects\\shopping-list\\server\\ShoppingList.ResourceAccess.cs\\ShoppingList.ResourceAccess.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ploviek\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

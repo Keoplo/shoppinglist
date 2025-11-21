@@ -1,0 +1,24 @@
+meta {
+  name: Find Products
+  type: http
+  seq: 2
+}
+
+get {
+  url: https://api.ah.nl/mobile-services/product/search/v2?query=banaan
+  body: none
+  auth: inherit
+}
+
+params:query {
+  query: banaan
+}
+
+headers {
+  Authorization: Bearer 364153882_05b-4217-b40c-b158fd20b03b
+  X-Application: AHWEBSHOP
+}
+
+settings {
+  encodeUrl: true
+}

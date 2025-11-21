@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "fN2n7jAG2Lk=",
+  "success": true,
+  "projectFilePath": "C:\\Personal Projects\\shopping-list\\server\\Shopping.List.Managers\\ShoppingList.Managers.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ploviek\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

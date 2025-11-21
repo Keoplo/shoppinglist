@@ -1,0 +1,21 @@
+meta {
+  name: Get Anonymous token
+  type: http
+  seq: 1
+}
+
+post {
+  url: https://api.ah.nl/mobile-auth/v1/auth/token/anonymous
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "clientId": "appie"
+  }
+}
+
+settings {
+  encodeUrl: true
+}
